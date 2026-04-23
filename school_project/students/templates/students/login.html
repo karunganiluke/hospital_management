@@ -1,0 +1,8 @@
+<!-- students/templates/students/login.html -->
+<form method="POST">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Login</button>
+</form>
+<a href="{% url 'student_register' %}">Logout</a>
+<a href="{% url 'password_reset' %}">Reset Password</a>
